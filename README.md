@@ -70,18 +70,36 @@ I am passionate about writing clean code, solving technical problems, and contin
 
 ---
 
+
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Razz-62&theme=radical&hide_border=true" height="190px" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Razz-62&show_icons=true&theme=radical&hide_border=true&count_private=false&include_all_commits=false" height="190px" />
+
+  <!-- GitHub Stats -->
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Razz-62&show_icons=true&theme=radical&hide_border=true"
+    height="190"
+    alt="GitHub Stats"
+  />
+
+  <!-- GitHub Streak -->
+  <img
+    src="https://streak-stats.demolab.com?user=Razz-62&theme=radical&hide_border=true"
+    height="190"
+    alt="GitHub Streak"
+  />
+
+  <br/><br/>
+
+  <!-- Top Languages -->
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Razz-62&layout=compact&theme=radical&hide_border=true&langs_count=8"
+    height="190"
+    alt="Top Languages"
+  />
+
 </div>
 
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Razz-62&layout=compact&theme=radical&hide_border=true&langs_count=8" height="190px" />
-</div>
 
 ---
 
