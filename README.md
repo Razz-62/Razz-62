@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>
-    Full Stack Web & Android Developer | MERN Stack <br/>
+    Full Stack Web & Android Developer | SQA Engineer <br/>
     Java & JavaScript Developer | Computer Science Engineer | AI/ML Enthusiast
   </strong>
 </p>
