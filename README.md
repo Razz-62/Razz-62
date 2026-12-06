@@ -18,14 +18,22 @@
 ---
 
 ## 📝 About Me
-I am a Full Stack Web & Android Developer specializing in **MERN stack development**. I build **efficient, scalable, and user-friendly applications** with a strong foundation in Computer Science. As a **CSE graduate**, I am passionate about clean code, version control, and solving complex architectural problems.
+
+I am a Computer Science graduate and Full Stack Web & Android Developer with a strong foundation in software development, database management, and application design. I enjoy building efficient, scalable, and user-friendly applications using modern web and mobile technologies.
+
+Alongside development, I am expanding my expertise in **Software Quality Assurance (SQA)**, with an interest in software testing, quality improvement, and delivering reliable applications. My development background helps me understand application functionality, identify potential issues, and approach software quality from both a developer's and a tester's perspective.
+
+I am passionate about writing clean code, solving technical problems, and continuously improving my skills in software development and quality assurance.
 
 ---
 
 ## ⚡ Current Activities
-* 🚀 Exploring advanced React patterns and typescript
-* 📱 Enhancing **mobile app performance** with Firebase and SQL
-* ⚙️ Designing and consuming RESTful APIs using Node.js and Express.js
+
+*  Exploring advanced React patterns and TypeScript to improve my frontend development skills.
+*  Enhancing my knowledge of mobile application development using Firebase and SQL.
+*  Designing and developing RESTful APIs using Node.js and Express.js.
+*  Learning software testing methodologies, test case design, and defect reporting to strengthen my Software Quality Assurance skills.
+*  Exploring API testing with Postman and improving my understanding of functional and regression testing.
 
 ---
 
