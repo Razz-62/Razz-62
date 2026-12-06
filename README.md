@@ -71,13 +71,14 @@ I am passionate about writing clean code, solving technical problems, and contin
 ---
 
 
+
 ## 📊 GitHub Stats
 
 <div align="center">
 
   <!-- GitHub Stats -->
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Razz-62&show_icons=true&theme=radical&hide_border=true"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Razz-62&theme=radical"
     height="190"
     alt="GitHub Stats"
   />
@@ -93,12 +94,13 @@ I am passionate about writing clean code, solving technical problems, and contin
 
   <!-- Top Languages -->
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Razz-62&layout=compact&theme=radical&hide_border=true&langs_count=8"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Razz-62&theme=radical"
     height="190"
     alt="Top Languages"
   />
 
 </div>
+
 
 
 ---
