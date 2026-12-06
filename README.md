@@ -1,9 +1,7 @@
+
+
 <p align="center">
-<img
-  src="https://i.ibb.co.com/DHXqXr5V/RUHIT-DHAR-RAZ-Linked-In-Banner.png"
-  alt="razz's Banner"
-  width="100%"
-/>
+   <img src="https://raw.githubusercontent.com/Razz-62/Razz-62/main/banner.png" alt="Razz's Banner" width="100%" />
 </p>
 
 <p align="center">
